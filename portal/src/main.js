@@ -107,7 +107,17 @@ const app = createApp(App);
     // The language the app starts in (saved choice or browser language, see
     // i18n/index.js). LX UI fixes this at install time; switching language later
     // does not re-localize date pickers.
-    locale: { locale: i18n.global.locale.value, firstDayOfTheWeek: 1 },
+    locale: {
+      locale: i18n.global.locale.value,
+      firstDayOfTheWeek: 1,
+      // lx-ui's default masks are Latvian ("dd.MM.yyyy." with a trailing dot). One
+      // locale-independent format, matching the placeholders in locales/*.json.
+      masks: {
+        input: "dd.MM.yyyy",
+        inputDateTime24hr: "dd.MM.yyyy HH:mm",
+        inputDateTimeFull24hr: "dd.MM.yyyy HH:mm:ss",
+      },
+    },
     texts: lxComponentTexts(),
     preload: {
       components: [

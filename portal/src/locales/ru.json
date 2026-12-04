@@ -44,12 +44,14 @@
     "myTrips": { "title": "Мои рейсы" }
   },
   "login": {
+    "forgot": "Забыли пароль? Попросите администратора сбросить его.",
     "subtitle": "Планирование рейсов, автобусов и водителей",
     "title": "Вход",
     "email": "Эл. почта",
     "password": "Пароль",
     "submit": "Войти",
     "error": {
+      "tooMany": "Слишком много попыток. Подождите несколько минут и попробуйте снова.",
       "invalid": "Неверная почта или пароль.",
       "generic": "Что-то пошло не так. Попробуйте ещё раз."
     },
@@ -372,6 +374,92 @@
     "fleetByStatus": "Автопарк по статусу",
     "fleetByStatusDescription": "Текущий автопарк, независимо от выбранного периода.",
     "noData": "В этом периоде нет рейсов."
+  },
+  "datePicker": {
+    "clear": "Очистить",
+    "clearButton": "Очистить значение",
+    "todayButton": "Вернуться к сегодняшнему дню",
+    "specialDatesButton": "Открыть события",
+    "closeSpecialDatesButton": "Закрыть события",
+    "clearStart": "Очистить начальное значение",
+    "clearEnd": "Очистить конечное значение",
+    "next": "Следующий",
+    "previous": "Предыдущий",
+    "nextMonth": "Следующий месяц",
+    "previousMonth": "Предыдущий месяц",
+    "nextYear": "Следующий год",
+    "previousYear": "Предыдущий год",
+    "nextDecade": "Следующее десятилетие",
+    "previousDecade": "Предыдущее десятилетие",
+    "doNotIndicateStart": "Не указывать начало",
+    "doNotIndicateEnd": "Не указывать конец",
+    "scrollUp": "Прокрутить вверх",
+    "scrollDown": "Прокрутить вниз",
+    "startDateLabel": "Дата начала",
+    "endDateLabel": "Дата окончания",
+    "dateFormatMessage": "Формат даты: день, месяц, год через точку",
+    "selectedStartDate": "Выбрана дата начала",
+    "noSpecialDates": "В этом месяце нет запланированных событий",
+    "inputManual": "Ввести вручную",
+    "bottomSheetClose": "Скрыть панель",
+    "scrollUpDown": "Прокрутить вверх или вниз",
+    "helperTextLabel": "Дополнительная информация",
+    "placeholderDate": "дд.мм.гггг",
+    "placeholderDateTime": "дд.мм.гггг чч:мм"
+  },
+  "lxComponents": {
+    "icon": {
+      "iconLabel": "Значок"
+    },
+    "textInput": {
+      "emptyValue": "Не указано",
+      "showPassword": "Показать пароль",
+      "hidePassword": "Скрыть пароль",
+      "helperTextLabel": "Дополнительная информация",
+      "clearSearch": "Очистить поиск"
+    },
+    "numberInput": {
+      "decreaseValue": "Уменьшить значение",
+      "increaseValue": "Увеличить значение",
+      "helperTextLabel": "Дополнительная информация",
+      "emptyValue": "Не указано"
+    },
+    "toggle": {
+      "valueYes": "Да",
+      "valueNo": "Нет",
+      "emptyValue": "Не указано",
+      "helperTextLabel": "Дополнительная информация"
+    },
+    "toolbar": {
+      "overflowMenu": "Открыть дополнительные действия",
+      "openSearch": "Открыть поиск",
+      "closeSearch": "Закрыть поиск",
+      "placeholder": "Введите часть названия или описания для поиска",
+      "search": "Искать",
+      "clear": "Очистить",
+      "selectAllRows": "Выбрать всё",
+      "clearSelected": "Снять выбор"
+    },
+    "overflowMenu": {
+      "overflowMenu": "Открыть дополнительные действия"
+    },
+    "expander": {
+      "badgeTypes": {
+        "default": "информационное сообщение",
+        "info": "информационное сообщение",
+        "success": "сообщение об успехе",
+        "warning": "предупреждение",
+        "error": "важное сообщение"
+      },
+      "clear": "Очистить",
+      "clearTitle": "",
+      "overflowMenu": "Открыть дополнительные действия"
+    },
+    "section": {
+      "required": "(обязательно)",
+      "optional": "(необязательно)",
+      "overflowMenu": "Открыть дополнительные действия"
+    }
   },
   "filterPanel": {
     "filters": "Фильтры",

@@ -44,12 +44,14 @@
     "myTrips": { "title": "Mani reisi" }
   },
   "login": {
+    "forgot": "Aizmirsāt paroli? Lūdziet administratoram to atiestatīt.",
     "subtitle": "Reisu, autobusu un vadītāju plānošana",
     "title": "Pieteikties",
     "email": "E-pasts",
     "password": "Parole",
     "submit": "Pieteikties",
     "error": {
+      "tooMany": "Pārāk daudz mēģinājumu. Lūdzu, uzgaidiet dažas minūtes un mēģiniet vēlreiz.",
       "invalid": "Nepareizs e-pasts vai parole.",
       "generic": "Kaut kas nogāja greizi. Lūdzu, mēģiniet vēlreiz."
     },
@@ -372,6 +374,92 @@
     "fleetByStatus": "Autoparks pēc statusa",
     "fleetByStatusDescription": "Pašreizējais autoparks, neatkarīgi no izvēlētā perioda.",
     "noData": "Šajā periodā nav reisu."
+  },
+  "datePicker": {
+    "clear": "Attīrīt",
+    "clearButton": "Attīrīt vērtību",
+    "todayButton": "Atgriezties uz šodienu",
+    "specialDatesButton": "Atvērt notikumus",
+    "closeSpecialDatesButton": "Aizvērt notikumus",
+    "clearStart": "Notīrīt sākuma vērtību",
+    "clearEnd": "Notīrīt beigu vērtību",
+    "next": "Nākamais",
+    "previous": "Iepriekšējais",
+    "nextMonth": "Nākamais mēnesis",
+    "previousMonth": "Iepriekšējais mēnesis",
+    "nextYear": "Nākamais gads",
+    "previousYear": "Iepriekšējais gads",
+    "nextDecade": "Nākamā dekāde",
+    "previousDecade": "Iepriekšējā dekāde",
+    "doNotIndicateStart": "Nenorādīt sākumu",
+    "doNotIndicateEnd": "Nenorādīt beigas",
+    "scrollUp": "Ritināt uz augšu",
+    "scrollDown": "Ritināt uz leju",
+    "startDateLabel": "Sākuma datums",
+    "endDateLabel": "Beigu datums",
+    "dateFormatMessage": "Datuma formāts ir diena, mēnesis, gads, atdalīts ar punktu",
+    "selectedStartDate": "Izvēlēts sākuma datums",
+    "noSpecialDates": "Šajā mēnesī nav ieplānotu notikumu",
+    "inputManual": "Ievadīt manuāli",
+    "bottomSheetClose": "Paslēpt paneli",
+    "scrollUpDown": "Ritināt uz augšu vai leju",
+    "helperTextLabel": "Papildinformācija",
+    "placeholderDate": "dd.mm.gggg",
+    "placeholderDateTime": "dd.mm.gggg st:mi"
+  },
+  "lxComponents": {
+    "icon": {
+      "iconLabel": "Piktogramma"
+    },
+    "textInput": {
+      "emptyValue": "Nav norādīts",
+      "showPassword": "Rādīt paroli",
+      "hidePassword": "Paslēpt paroli",
+      "helperTextLabel": "Papildinformācija",
+      "clearSearch": "Notīrīt meklēšanu"
+    },
+    "numberInput": {
+      "decreaseValue": "Samazināt vērtību",
+      "increaseValue": "Palielināt vērtību",
+      "helperTextLabel": "Papildinformācija",
+      "emptyValue": "Nav norādīts"
+    },
+    "toggle": {
+      "valueYes": "Jā",
+      "valueNo": "Nē",
+      "emptyValue": "Nav norādīts",
+      "helperTextLabel": "Papildinformācija"
+    },
+    "toolbar": {
+      "overflowMenu": "Atvērt papildu iespējas",
+      "openSearch": "Atvērt meklētāju",
+      "closeSearch": "Aizvērt meklētāju",
+      "placeholder": "Ievadiet nosaukuma vai apraksta daļu, lai sameklētu ierakstus",
+      "search": "Meklēt",
+      "clear": "Notīrīt",
+      "selectAllRows": "Izvēlēties visu",
+      "clearSelected": "Attīrīt izvēles"
+    },
+    "overflowMenu": {
+      "overflowMenu": "Atvērt papildu iespējas"
+    },
+    "expander": {
+      "badgeTypes": {
+        "default": "informatīvs paziņojums",
+        "info": "informatīvs paziņojums",
+        "success": "sekmīgs paziņojums",
+        "warning": "brīdinājums",
+        "error": "svarīgs paziņojums"
+      },
+      "clear": "Notīrīt",
+      "clearTitle": "",
+      "overflowMenu": "Atvērt papildu iespējas"
+    },
+    "section": {
+      "required": "(obligāts)",
+      "optional": "(neobligāts)",
+      "overflowMenu": "Atvērt papildu iespējas"
+    }
   },
   "filterPanel": {
     "filters": "Filtri",

@@ -22,5 +22,10 @@ export default function useFormValidation(rules) {
     return Object.keys(fieldErrors.value).length === 0;
   }
 
-  return { fieldErrors, invalidProps, validate };
+  // Forgets that a submit happened, so the fields go back to showing no messages.
+  function reset() {
+    submitted.value = false;
+  }
+
+  return { fieldErrors, invalidProps, validate, reset };
 }

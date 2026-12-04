@@ -13,6 +13,9 @@
 // without any error, because it always failed `next instanceof Date`.
 import { computed } from "vue";
 import { LxDateTimePicker } from "@dativa-lv/lx-ui";
+import useDateTexts from "@/hooks/dateTexts";
+
+const { texts, placeholderDateTime } = useDateTexts();
 
 const modelValue = defineModel({ type: String, default: "" }); // "" | "YYYY-MM-DDTHH:MM"
 
@@ -43,5 +46,5 @@ const dateValue = computed({
 </script>
 
 <template>
-  <LxDateTimePicker v-model="dateValue" kind="date-time" />
+  <LxDateTimePicker v-model="dateValue" kind="date-time" :texts="texts" :placeholder="placeholderDateTime" />
 </template>

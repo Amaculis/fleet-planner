@@ -72,13 +72,13 @@ test("the timeline date picker jumps directly to a day, week or month", async ({
     await page.waitForLoadState("networkidle");
   };
 
-  await pick("day", "15.10.2026.");
-  await expect(page.locator(".timeline-date-field input").first()).toHaveValue("15.10.2026.");
+  await pick("day", "15.10.2026");
+  await expect(page.locator(".timeline-date-field input").first()).toHaveValue("15.10.2026");
 
-  await pick("week", "15.10.2026."); // a Thursday: the Monday-first week is Oct 12-18
+  await pick("week", "15.10.2026"); // a Thursday: the Monday-first week is Oct 12-18
   await expect(page.locator(".timeline-range-label")).toContainText("Oct 12, 2026 – Oct 18, 2026");
 
-  await pick("month", "15.11.2026.");
+  await pick("month", "15.11.2026");
   await expect(page.locator(".timeline-range-label")).toContainText("November 2026");
 
   expect(errors, `console errors picking timeline dates:\n${errors.join("\n")}`).toEqual([]);

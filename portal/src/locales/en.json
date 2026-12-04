@@ -44,12 +44,14 @@
     "myTrips": { "title": "My trips" }
   },
   "login": {
+    "forgot": "Forgot your password? Ask an administrator to reset it.",
     "subtitle": "Plan trips, buses and drivers",
     "title": "Sign in",
     "email": "Email",
     "password": "Password",
     "submit": "Sign in",
     "error": {
+      "tooMany": "Too many attempts. Please wait a few minutes and try again.",
       "invalid": "Incorrect email or password.",
       "generic": "Something went wrong. Please try again."
     },
@@ -372,6 +374,92 @@
     "fleetByStatus": "Fleet by status",
     "fleetByStatusDescription": "The current fleet, regardless of the selected period.",
     "noData": "No trips in this period."
+  },
+  "datePicker": {
+    "clear": "Clear",
+    "clearButton": "Clear value",
+    "todayButton": "Back to today",
+    "specialDatesButton": "Open events",
+    "closeSpecialDatesButton": "Close events",
+    "clearStart": "Clear start value",
+    "clearEnd": "Clear end value",
+    "next": "Next",
+    "previous": "Previous",
+    "nextMonth": "Next month",
+    "previousMonth": "Previous month",
+    "nextYear": "Next year",
+    "previousYear": "Previous year",
+    "nextDecade": "Next decade",
+    "previousDecade": "Previous decade",
+    "doNotIndicateStart": "Do not specify a start",
+    "doNotIndicateEnd": "Do not specify an end",
+    "scrollUp": "Scroll up",
+    "scrollDown": "Scroll down",
+    "startDateLabel": "Start date",
+    "endDateLabel": "End date",
+    "dateFormatMessage": "The date format is day, month, year, separated by dots",
+    "selectedStartDate": "Start date selected",
+    "noSpecialDates": "No events planned this month",
+    "inputManual": "Enter manually",
+    "bottomSheetClose": "Hide panel",
+    "scrollUpDown": "Scroll up or down",
+    "helperTextLabel": "Additional information",
+    "placeholderDate": "dd.mm.yyyy",
+    "placeholderDateTime": "dd.mm.yyyy hh:mm"
+  },
+  "lxComponents": {
+    "icon": {
+      "iconLabel": "Icon"
+    },
+    "textInput": {
+      "emptyValue": "Not specified",
+      "showPassword": "Show password",
+      "hidePassword": "Hide password",
+      "helperTextLabel": "Additional information",
+      "clearSearch": "Clear search"
+    },
+    "numberInput": {
+      "decreaseValue": "Decrease value",
+      "increaseValue": "Increase value",
+      "helperTextLabel": "Additional information",
+      "emptyValue": "Not specified"
+    },
+    "toggle": {
+      "valueYes": "Yes",
+      "valueNo": "No",
+      "emptyValue": "Not specified",
+      "helperTextLabel": "Additional information"
+    },
+    "toolbar": {
+      "overflowMenu": "Open more options",
+      "openSearch": "Open search",
+      "closeSearch": "Close search",
+      "placeholder": "Type part of a name or description to search",
+      "search": "Search",
+      "clear": "Clear",
+      "selectAllRows": "Select all",
+      "clearSelected": "Clear selection"
+    },
+    "overflowMenu": {
+      "overflowMenu": "Open more options"
+    },
+    "expander": {
+      "badgeTypes": {
+        "default": "informational notice",
+        "info": "informational notice",
+        "success": "success notice",
+        "warning": "warning",
+        "error": "important notice"
+      },
+      "clear": "Clear",
+      "clearTitle": "",
+      "overflowMenu": "Open more options"
+    },
+    "section": {
+      "required": "(required)",
+      "optional": "(optional)",
+      "overflowMenu": "Open more options"
+    }
   },
   "filterPanel": {
     "filters": "Filters",

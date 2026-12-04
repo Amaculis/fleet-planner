@@ -17,12 +17,15 @@ import useErrors from "@/hooks/errors";
 import useFormTexts from "@/hooks/formTexts";
 import useFormActions from "@/hooks/formActions";
 import useFormValidation from "@/hooks/formValidation";
+import { plainTexts } from "@/i18n";
 
 const i18n = useI18n();
 const route = useRoute();
 const router = useRouter();
 const errors = useErrors();
 const formTexts = useFormTexts();
+
+const numberInputTexts = computed(() => plainTexts("lxComponents.numberInput"));
 
 const isNew = computed(() => route.name === "busNew");
 const id = computed(() => route.params.id);
@@ -152,6 +155,7 @@ onMounted(load);
           :min="1"
           :max="MAX_SEATS"
           :step="1"
+          :texts="numberInputTexts"
           v-bind="invalidProps('seats')"
         />
       </LxRow>

@@ -7,6 +7,9 @@
 // day in a timezone west of UTC), but built explicitly from Y/M/D components instead.
 import { computed } from "vue";
 import { LxDateTimePicker } from "@dativa-lv/lx-ui";
+import useDateTexts from "@/hooks/dateTexts";
+
+const { texts, placeholderDate } = useDateTexts();
 
 const modelValue = defineModel({ type: String, default: "" }); // "" | "YYYY-MM-DD"
 
@@ -38,5 +41,5 @@ const dateValue = computed({
 </script>
 
 <template>
-  <LxDateTimePicker v-model="dateValue" kind="date" />
+  <LxDateTimePicker v-model="dateValue" kind="date" :texts="texts" :placeholder="placeholderDate" />
 </template>
