@@ -36,7 +36,7 @@ source .env
 set +a
 
 # Must match @playwright/test in portal/package.json (pinned by digest, like the other images).
-PLAYWRIGHT_IMAGE="mcr.microsoft.com/playwright:v1.64.1-jammy@sha256:a3966b653e8d48a30901889081b616307fca73e0d843a117fadf6609397dac38"
+PLAYWRIGHT_IMAGE="mcr.microsoft.com/playwright:v1.65.1-jammy@sha256:b0ee5ce5e14ac42c394c0564a0a30adbda052153c611561bb2d31263593d6dd8"
 
 # node_modules is shadowed by a named volume, not the bind mount: `npm install`
 # inside this Linux container would otherwise write Linux-symlinked node_modules
