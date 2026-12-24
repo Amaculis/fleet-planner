@@ -15,8 +15,8 @@
     "lint": "eslint src e2e"
   },
   "dependencies": {
-    "@dativa-lv/lx-ui": "2.3.14",
-    "axios": "^1.21.1",
+    "@dativa-lv/lx-ui": "2.3.18",
+    "axios": "^1.22.0",
     "pinia": "^4.1.0",
     "vue": "3.5.45",
     "vue-i18n": "^11.4.23",
